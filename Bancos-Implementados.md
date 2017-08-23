@@ -26,3 +26,5 @@
 ![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=boletonet&DownloadId=528045)
 * Banco do Nordeste <br>
 ![](http://download-codeplex.sec.s-msft.com/Download/SourceControlFileDownload.ashx?ProjectName=boletonet&changeSetId=90434&itemId=1939153)
+* Votorantim <br>
+![](https://raw.githubusercontent.com/jonataspc/boletonet/014356285f865480fafe6f9f16db24aa32466c72/src/Boleto.Net/Imagens/655.jpg)
