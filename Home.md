@@ -10,3 +10,5 @@ Caso queira participar do projeto, enviar idéias, sugestões e críticas, entre
 
 
 [Documentação do Arquivo de Retorno CBR643](http://www.bb.com.br/docs/pub/emp/empl/dwn/Doc2628CBR643Pos7.pdf)
+
+[Documentação Layout de cobranca Bradesco](https://banco.bradesco/assets/pessoajuridica/pdf/4008-524-0121-layout-cobranca-versao-portugues.pdf)
