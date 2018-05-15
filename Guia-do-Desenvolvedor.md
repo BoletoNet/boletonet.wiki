@@ -36,7 +36,7 @@ Para ajustar a separação entre o símbolo da moeda e o valor utilize a proprie
 BoletoBancario.RemoveSimboloMoedaValorDocumento
 ``` 
 
-O método **AjustaTamanhoFonte** pode ser chamado antes ou depois do método **Valida**.
+A propriedade **RemoveSimboloMoedaValorDocumento** pode ser setada antes ou depois do método **Valida**.
 
 ``` C#
         boletoBancario.Boleto = b;
