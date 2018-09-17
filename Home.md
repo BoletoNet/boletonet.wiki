@@ -14,3 +14,5 @@ Caso queira participar do projeto, enviar idéias, sugestões e críticas, entre
 [Documentação Layout de cobrança Bradesco](https://banco.bradesco/assets/pessoajuridica/pdf/4008-524-0121-layout-cobranca-versao-portugues.pdf)
 
 [Documentação/Downloads cobrança Caixa, incluindo validador](http://www.caixa.gov.br/empresa/pagamentos-recebimentos/recebimentos/nova-cobranca-bancaria/Paginas/default.aspx)
+
+[Validação de Layout de remessa Banco do Brasil (WEB)](https://www.bb.com.br/pbb/pagina-inicial/aplicativos-bb#/)
